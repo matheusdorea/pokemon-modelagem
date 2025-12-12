@@ -1,0 +1,8 @@
+matplotlib
+pandas
+seaborn
+numpy
+statsmodels
+scipy
+scikit-learn
+pycaret
